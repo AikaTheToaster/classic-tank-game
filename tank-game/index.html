@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tank Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="mainMenu">
+        <h1>Classic Tank Game</h1>
+        <button id="normalModeBtn" class="menu-button">Normal Mode</button>
+        <button id="speedrunModeBtn" class="menu-button">Speedrun Mode</button>
+    </div>
+
+    <h1 id="gameTitle" style="display: none;">Classic Tank Game</h1>
+    <div id="timer" style="display: none; font-size: 1.5em; margin-bottom: 10px;">Time: 00:00:00</div>
+    <canvas id="gameCanvas" width="800" height="600" style="display: none;"></canvas>
+
+    <div id="victoryScreen" class="game-over-screen" style="display: none;">
+        <h2>VICTORY!</h2>
+        <p id="finalTime" style="display: none;"></p>
+        <button id="replayVictoryBtn">Replay Level</button>
+        <button id="nextLevelBtn">Next Level</button>
+        <button id="backToMenuVictoryBtn" style="display: none;">Back to Menu</button>
+    </div>
+
+    <div id="defeatScreen" class="game-over-screen" style="display: none;">
+        <h2>DEFEATED!</h2>
+        <button id="replayDefeatBtn">Replay Level</button>
+        <button id="backToMenuDefeatBtn" style="display: none;">Back to Menu</button>
+    </div>
+
+    <script src="level2.js"></script>
+    <script src="level3.js"></script>
+    <script src="level4.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+body {
+    background-color: #333;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+canvas {
+    background-color: #000;
+    border: 2px solid #fff;
+}
+
+#mainMenu {
+    text-align: center;
+}
+
+#mainMenu h1 {
+    font-size: 3em;
+    margin-bottom: 40px;
+}
+
+.menu-button {
+    display: block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 30px;
+    margin: 20px auto;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.5em;
+    transition: background-color 0.3s ease;
+    width: 300px;
+}
+
+.menu-button:hover {
+    background-color: #45a049;
+}
+
+#speedrunModeBtn {
+    background-color: #008CBA; /* Blue */
+}
+
+#speedrunModeBtn:hover {
+    background-color: #007B9E;
+}
+
+.game-over-screen {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    border: 2px solid #fff;
+    text-align: center;
+    z-index: 100;
+}
+
+.game-over-screen h2 {
+    margin-top: 0;
+    font-size: 3em;
+    color: #eee;
+}
+
+.game-over-screen button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 30px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+}
+
+.game-over-screen button:hover {
+    background-color: #45a049;
+}
